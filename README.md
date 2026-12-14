@@ -1,1 +1,3 @@
-# lab-manager-25S1020112
+# Lab Manager
+- Họ và tên: Phan Công Tuấn
+- Mã sinh viên: 25S1020112
